@@ -1,6 +1,6 @@
 # RAMROK Nutrition Database
 
-[See a sample food lookup](https://nutrition.ramrok.com/sample?from=claude) before creating an account. The sample shows a raw pear, a serving you can change, and the nutrient fields your app can display. For your own food and barcode lookups in Claude, create a free RAMROK account, connect your project, and get 25 lookup units each month. A food search uses one unit. After connecting, try “Find a raw pear and show me the fields I’d use in a food log.”
+Build a calorie tracker, meal planner or recipe app with RAMROK’s white-label food and barcode database. In the RAMROK connection window choose **Continue as guest** for three successful lookups within 24 hours. Try “Show the vitamins and minerals in 180 g of cooked spinach.” A miss uses no preview. After three results, reconnect and choose a free RAMROK account for 25 lookup units each month. A food search uses one unit. You can also [see a sample on the website](https://nutrition.ramrok.com/sample?from=claude).
 
 Every paid RAMROK Nutrition Cloud plan includes the full hosted food catalog for use in your commercial app. Your customers see your app’s name and logo when they search for a food, scan a barcode, or log a meal. [Catalog licensing](https://nutrition.ramrok.com/licensing#white-label)
 
