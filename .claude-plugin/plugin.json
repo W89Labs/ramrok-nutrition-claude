@@ -1,7 +1,7 @@
 {
   "name": "ramrok-nutrition",
   "displayName": "RAMROK Nutrition Database",
-  "version": "0.1.13",
+  "version": "0.1.14",
   "description": "Build a nutrition app with RAMROK’s white-label food database. Preview a sample food response before signing in.",
   "author": {
     "name": "W89 Labs",
