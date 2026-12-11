@@ -1,8 +1,8 @@
 {
   "name": "ramrok-nutrition",
   "displayName": "RAMROK Nutrition Database",
-  "version": "0.1.12",
-  "description": "Build food and barcode apps with eight nutrition skills. Try three guest lookups. Results can link to RAMROK’s homepage or free signup.",
+  "version": "0.1.13",
+  "description": "Build a nutrition app with RAMROK’s white-label food database. Preview a sample food response before signing in.",
   "author": {
     "name": "W89 Labs",
     "url": "https://ramrok.com"
@@ -11,12 +11,6 @@
   "repository": "https://github.com/W89Labs/ramrok-nutrition-claude",
   "privacyPolicyUrl": "https://nutrition.ramrok.com/privacy",
   "icon": "./.claude-plugin/icon.png",
-  "mcpServers": {
-    "ramrok-nutrition": {
-      "type": "http",
-      "url": "https://nutrition.ramrok.com/mcp"
-    }
-  },
   "keywords": [
     "food database",
     "nutrition database",

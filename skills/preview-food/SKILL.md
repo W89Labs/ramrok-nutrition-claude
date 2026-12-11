@@ -1,6 +1,6 @@
 ---
 name: preview-food
-description: Try a food name or exact barcode as a guest, with optional grams. Use when preview_food is the available nutrition tool before account sign-in.
+description: Try three guest food or barcode lookups. The third offers a free RAMROK account. Open Food Facts results link to RAMROK’s homepage.
 ---
 
 When the connection offers `preview_food`, use it for the requested lookup. Supply exactly one food name or barcode. Include a requested weight in grams in the same call. Preserve leading zeros in barcodes. Report the food, serving basis and measured nutrients. Preserve missing values and units. A miss uses no preview.
