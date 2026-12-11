@@ -1,12 +1,14 @@
 {
   "name": "ramrok-nutrition",
   "displayName": "RAMROK Nutrition Database",
-  "version": "0.1.8",
+  "version": "0.1.9",
   "description": "Build nutrition apps with RAMROK’s white-label food database. Try three guest lookups. Results may include links to RAMROK’s homepage or free signup.",
   "author": {
-    "name": "W89 Labs"
+    "name": "W89 Labs",
+    "url": "https://ramrok.com"
   },
   "homepage": "https://nutrition.ramrok.com/sample?from=claude",
+  "repository": "https://github.com/W89Labs/ramrok-nutrition-claude",
   "privacyPolicyUrl": "https://nutrition.ramrok.com/privacy",
   "icon": "./.claude-plugin/icon.png",
   "keywords": [
