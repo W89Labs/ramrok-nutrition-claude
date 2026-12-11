@@ -1,15 +1,26 @@
 # RAMROK Nutrition Database
 
-Build a calorie tracker, meal planner or recipe app with RAMROK’s white-label food and barcode database. In the RAMROK connection window choose **Continue as guest** for three successful lookups within 24 hours. Try “Show the vitamins and minerals in 180 g of cooked spinach.” A miss uses no preview. After three results, reconnect and choose a free RAMROK account for 25 lookup units each month. A food search uses one unit. The plugin homepage has a sample you can try.
+Build a calorie tracker, meal planner or recipe app with RAMROK’s hosted food and barcode database. Try three successful guest lookups within 24 hours. A miss uses no preview. A free RAMROK account includes 25 lookup units per month.
 
-**RAMROK’s own promotion in results.** After the nutrition facts in your third successful guest lookup, RAMROK invites you to create or connect a free account for 25 lookup units per month. You’ll see the same invitation if you try another guest lookup after reaching the limit. Results that use Open Food Facts records also end with a link to the RAMROK Nutrition Cloud homepage, where RAMROK describes its free and paid services.
+| Skill | What a developer can build | Access |
+|---|---|---|
+| Preview a food | Try a name or exact barcode and an optional weight in grams in one request. | Guest |
+| Search foods | Find matching foods by name, brand or preparation. | Connected project |
+| Barcode lookup | Identify one packaged product by its exact UPC or EAN. | Connected project with barcode access |
+| Nutrition facts | Display a food’s calories, macronutrients, vitamins and minerals with their units. | Connected project |
+| Calculate portions | Scale a matched food by weight, volume or a supported household serving. | Connected project |
+| Compare foods | Compare two to six identified foods on a common basis. | Connected project |
+| Recipe nutrition | Calculate totals and per-serving values from measured ingredients. | Project with recipe access |
+| Suggest a correction | Propose a documented catalog correction for review. | Project exposing the proposal tool with explicit submission permission |
 
-Every paid RAMROK Nutrition Cloud plan includes the full hosted food catalog for use in your commercial app. Your customers see your app’s name and logo when they search for a food, scan a barcode, or log a meal.
+## Try the database
 
-The seven skills cover food search, barcode lookup, nutrition facts, portions, comparisons, recipes and reviewed corrections. Sign in through the RAMROK authorization window, choose a project and approve the permissions shown. Keep verification codes and credentials in that window. Use get_catalog_capabilities to see the current edition, allowed tools and usage. The RAMROK catalog returns food IDs, nutrition units, serving bases and catalog editions. A missing nutrient is null and a reported zero is 0.
+Choose **Continue as guest** in the RAMROK connection window, then ask “Show the vitamins and minerals in 180 g of cooked spinach.” After connecting a project, try “Compare 100 g of raw pear and raw apple,” or “Calculate four servings from 200 g of pear and 100 g of banana.”
 
-To scale a match, pass the exact foodId from Search Foods or Barcode Lookup to Calculate Portions. Use a supported catalog serving for a kitchen measure, or weigh it in grams. Recipe Nutrition identifies each ingredient before combining amounts.
+## Links in results
 
-Projects can propose corrections when their connection exposes the proposal tool and has explicit foods:submit permission. The standard directory connection requests read and recipe scopes. A reviewer evaluates each proposal.
+RAMROK invites the user to create or connect a free account after the complete third successful guest result and when a later guest lookup reaches the limit. Results based on Open Food Facts records carry one link to the RAMROK Nutrition Cloud homepage, which describes its free and paid services. Results based only on USDA records omit that credit. Both destinations belong to RAMROK.
 
-The RAMROK Nutrition Cloud website has the developer reference, catalog licensing terms, privacy policy and support contact.
+## Using the results in an app
+
+Use the food ID from search or barcode lookup for portions, comparisons and recipe calculations. Keep the serving basis and nutrient units with their values. A missing value is unknown and a reported zero is zero. The standard directory connection requests read and recipe scopes. The service checks access before accepting a correction proposal. Use the RAMROK authorization window for credentials. The plugin homepage links to the sample, developer reference, privacy policy and support.
