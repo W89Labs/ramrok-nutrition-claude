@@ -1,10 +1,11 @@
 {
   "name": "ramrok-nutrition",
   "displayName": "RAMROK Nutrition Database",
-  "version": "0.1.17",
+  "version": "0.1.18",
   "description": "Look up food by name or barcode, check nutrients, compare portions and calculate recipe totals.",
   "author": {
-    "name": "W89 Labs"
+    "name": "W89 Labs",
+    "url": "https://ramrok.com"
   },
   "icon": "./.claude-plugin/icon.png",
   "keywords": [
