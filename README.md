@@ -1,13 +1,7 @@
 # RAMROK Nutrition Database
 
-[See a sample food lookup](https://nutrition.ramrok.com/sample?from=claude) before creating an account. The sample shows a raw pear, a serving you can change, and the nutrient fields your app can display. For your own food and barcode lookups in Claude, create a free RAMROK account, connect your project, and get 25 lookup units each month. A food search uses one unit. After connecting, try “Find a raw pear and show me the fields I’d use in a food log.”
+Connect in Claude. Choose Continue as guest for three successful lookups in 24 hours. Return to chat and ask “How many calories are in 150 g of raw pear?” A missing match uses no lookup.
 
-Every paid RAMROK Nutrition Cloud plan includes the full hosted food catalog for use in your commercial app. Your customers see your app’s name and logo when they search for a food, scan a barcode, or log a meal. [Catalog licensing](https://nutrition.ramrok.com/licensing#white-label)
+Guests can look up a food or barcode and include a weight in grams. To compare two foods, use the same weight for both. Each food uses one lookup.
 
-The seven skills cover food search, barcode lookup, nutrition facts, portions, comparisons, recipes and reviewed corrections. Sign in through the RAMROK authorization window, choose a project and approve the permissions shown. Keep verification codes and credentials in that window. Use get_catalog_capabilities to see the current edition, allowed tools and usage. The RAMROK catalog returns food IDs, nutrition units, serving bases and catalog editions. A missing nutrient is null and a reported zero is 0.
-
-To scale a match, pass the exact foodId from Search Foods or Barcode Lookup to Calculate Portions. Use a supported catalog serving for a kitchen measure, or weigh it in grams. Recipe Nutrition identifies each ingredient before combining amounts. [Combine tools](https://nutrition.ramrok.com/docs#combine-tools)
-
-[Developer documentation](https://nutrition.ramrok.com/docs)
-
-Projects can propose corrections when their connection exposes the proposal tool and has explicit foods:submit permission. The standard directory connection requests read and recipe scopes. A reviewer evaluates each proposal. [Plugin source](https://github.com/W89Labs/ramrok-nutrition-claude) · [Privacy](https://nutrition.ramrok.com/privacy) · [Support](https://nutrition.ramrok.com/support)
+For the other tools, use the connection window to sign in and select a project. Search by food name or barcode, check nutrients, calculate portions, compare foods or total a recipe. A correction requires submission permission and confirmation. Keep passwords, verification codes and keys in the connection window.
