@@ -9,4 +9,8 @@ When preview_food is available for a guest, use it once per requested food. Send
 
 When the interactive card shows the requested serving, it provides the full answer. Add at most one short sentence. Skip any second nutrient list, table, catalog details or usage receipt. Without a card, give the requested breakdown once with the serving and units. Answer specific follow-up questions directly. Honor requests for plain text or technical details and keep any limit notice.
 
-Include previewsRemaining once, counting what is visible on the card. Keep missing values distinct from zero. A miss uses no preview. Check the spelling or exact digits before trying a different query. Keep the brand, preparation and dietary qualifiers. Give the last successful result in full before explaining any limit. If a later request reaches the limit, explain how to reconnect in Claude and sign in. Keep credentials in the connection window.
+For guests, use the latest `previewsRemaining` from the service. Count what the card already shows. At zero, keep the last result visible and stop. If the next step is missing, explain how to reconnect RAMROK in Claude’s Connectors page or via `/mcp` in Claude Code, sign in and approve access. Creating an account alone does not connect it.
+
+For signed-in users, report allowances in lookup units. A name search with a serving calculation uses two units. If blocked, preserve completed results, give the returned reset time and any limits link once, and stop. Never retry automatically or estimate a missing result.
+
+Keep missing values distinct from zero. A miss uses no preview. Check the spelling or exact digits before trying a different query. Keep the brand, preparation and dietary qualifiers. Keep credentials in the connection window.
